@@ -9,3 +9,6 @@
 ---
 - **[Deep Learning](https://drive.google.com/drive/folders/16fFuXnqZ-NnLpCS6t1gOxSCXzoNOdqnn?usp=sharing)**
   - 딥 러닝 강의 실습 과제, (Google Drive)
+---
+- etc
+  - 소소하게 컴퓨터 보안 관련 과제파일 하나 올려놓았음.
